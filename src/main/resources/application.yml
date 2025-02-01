@@ -13,10 +13,13 @@ spring:
 #          search-locations: classpath:/config
         git:
           uri: https://github.com/9216VIVEK/microservices.git
+
           default-label: master
           timeout: 5
           clone-on-start: true
           force-pull: true
+          username: 9216VIVEK
+          password: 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
 
 server:
   port: 9092
