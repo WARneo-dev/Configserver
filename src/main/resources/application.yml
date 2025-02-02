@@ -2,6 +2,12 @@ spring:
   application:
     name: configserver
 
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
   profiles:
     active: git
   #    active: native
@@ -21,5 +27,24 @@ spring:
           username: 9216VIVEK
           password: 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
 
+encrypt:
+  key: "$2a$12$nWiziodMqTLOlQcIyFGC7OEd/hu83VxT3VcQE9L2bf29kYMzC6772"
+
 server:
   port: 9092
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  health:
+    readiness-state:
+      enabled: true
+    liveness-state:
+      enabled: true
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
