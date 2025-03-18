@@ -19,7 +19,7 @@ spring:
           clone-on-start: true
           force-pull: true
           username: 9216VIVEK
-          password: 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
+          password: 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
 
 encrypt:
   key: "$2a$12$nWiziodMqTLOlQcIyFGC7OEd/hu83VxT3VcQE9L2bf29kYMzC6772"
